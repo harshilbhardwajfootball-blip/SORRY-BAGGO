@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorry My Love ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            background: linear-gradient(to bottom, #ffc0cb, #d8bfd8);
+            background-image: url('https://media.istockphoto.com/id/1367459888/vector/fantasy-background-pattern-in-pastel-colors-pink-sky-with-stars-and-hearts-vector.jpg');
+            background-size: cover;
+            color: #333;
+            text-align: center;
+            overflow: hidden;
+        }
+        .container {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.2);
+        }
+        h1 {
+            font-size: 3em;
+            color: #ff1493;
+            text-shadow: 2px 2px #fff;
+        }
+        p {
+            font-size: 1.5em;
+            margin: 20px;
+        }
+        .flirty {
+            font-style: italic;
+            color: #800080;
+            font-size: 1.8em;
+            margin: 30px;
+        }
+        .hearts {
+            font-size: 2em;
+            animation: float 3s infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0); }
+        }
+        .popup {
+            display: none;
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0,0,0,0.7);
+            justify-content: center;
+            align-items: center;
+            z-index: 100;
+        }
+        .popup-content {
+            background: white;
+            padding: 30px;
+            border-radius: 30px;
+            text-align: center;
+            max-width: 500px;
+            box-shadow: 0 0 30px pink;
+        }
+        .popup img {
+            width: 300px;
+            border-radius: 20px;
+        }
+        button {
+            background: #ff69b4;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.5em;
+            border-radius: 50px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        button:hover {
+            background: #ff1493;
+        }
+    </style>
+</head>
+<body onLoad="setTimeout(showPopup, 10000)"> <!-- 10 seconds suspense ke baad pop-up -->
+
+    <div class="container">
+        <h1>My Sweetest Baby ❤️🐰</h1>
+        <p>Baby, I'm so sorry ki maine tere beautiful art ko properly appreciate nahi kiya aur baat bhi nahi ki. 😔</p>
+        <p>Tera har drawing, har creation itna amazing hai – tu ek real artist hai, aur main dumb tha jo usko notice nahi kiya jaise deserve karti hai. Tere talent se main hamesha impressed hoon! 🎨✨</p>
+        <p>Tu meri life ki sabse cute aur talented girl hai. Please forgive me na? 🥺</p>
+        
+        <div class="flirty">
+            You're so cute, even when you're mad at me... it makes me want to pull you closer. 😏<br><br>
+            Your art isn't the only masterpiece – you are my favorite work of art. ❤️<br><br>
+            I have a dark side, but it only lights up when I'm thinking about you... dangerously obsessed. 🔥<br><br>
+            If being naughty gets your attention, I'll be very, very bad just for you. 😉<br><br>
+            You deserve someone who ruins your lipstick, not your mascara... let me fix that. 💋
+        </div>
+        
+        <p class="hearts">❤️ 💜 ❤️ 💜 ❤️</p>
+        
+        <p>Scroll down aur wait karo thoda... ek surprise hai tere liye! 🐰</p>
+        
+        <button onClick="showPopup()">Abhi Surprise Dekhna Hai? Click Here!</button>
+    </div>
+
+    <div class="popup" id="sorryPopup">
+        <div class="popup-content">
+            <h2>I'm really really SORRY baby! 🥺❤️</h2>
+            <p>Please forgive your silly boyfriend... I love you more than anything! Tu nahi maaf karegi toh yeh bunny rotega forever 😭</p>
+            <img src="https://media.tenor.com/6fFUmXZFZRIAAAAM/sad-bunny.gif" alt="Cute Sorry Bunny">
+            <br>
+            <button onClick="document.getElementById('sorryPopup').style.display='none'">Maaf Kiya? ❤️</button>
+        </div>
+    </div>
+
+    <script>
+        function showPopup() {
+            document.getElementById('sorryPopup').style.display = 'flex';
+        }
+    </script>
+
+</body>
+</html>
